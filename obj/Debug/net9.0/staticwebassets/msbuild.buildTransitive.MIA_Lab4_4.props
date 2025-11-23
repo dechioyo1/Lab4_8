@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../buildMultiTargeting/MIA_Lab4_4.props" />
+</Project>
